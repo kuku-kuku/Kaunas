@@ -51,7 +51,7 @@ function buildTrial(b) {
   if (!childName || !birthYear || !parentName || phone.replace(/\D/g, "").length < 8 || b.consent !== true) {
     return { error: "Trūksta privalomų laukų" };
   }
-  if (email && !isEmail(email)) return { error: "Neteisingas el. pašto adresas" };
+  if (!isEmail(email)) return { error: "Įrašykite teisingą el. pašto adresą" };
   return {
     subject: `Registracija į treniruotę: ${childName} (${birthYear})`,
     html: emailLayout("Registracija į bandomąją treniruotę", [
@@ -59,7 +59,7 @@ function buildTrial(b) {
       ["Tėvai / globėjai", parentName], ["Telefonas", phone], ["El. paštas", email],
       ["Sutikimas", "Sutiko su duomenų tvarkymu (privatumo politika)"],
     ], message),
-    replyTo: email || null,
+    replyTo: email,
   };
 }
 

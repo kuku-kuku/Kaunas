@@ -29,7 +29,7 @@ export default function Registracija() {
     if (!v.birthYear) e.birthYear = page.errors.birthYear;
     if (v.parentName.trim().length < 2) e.parentName = page.errors.parentName;
     if (!isPhone(v.phone)) e.phone = page.errors.phone;
-    if (v.email.trim() && !isEmail(v.email)) e.email = page.errors.email;
+    if (!isEmail(v.email.trim())) e.email = page.errors.email;
     if (!v.consent) e.consent = page.errors.consent;
     return e;
   }, []);
@@ -189,6 +189,8 @@ export default function Registracija() {
                     inputMode="email"
                     label={page.form.email.label}
                     autoComplete={page.form.email.autoComplete}
+                    hint={page.form.email.hint}
+                    required
                     error={visibleError('email')}
                   />
                   <TextField

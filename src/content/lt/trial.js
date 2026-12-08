@@ -26,7 +26,7 @@ export const trialPage = {
     },
     parentName: { label: 'Jūsų vardas', autoComplete: 'name' },
     phone: { label: 'Telefonas', autoComplete: 'tel', hint: 'Treneris paskambins šiuo numeriu.' },
-    email: { label: 'El. paštas', autoComplete: 'email' },
+    email: { label: 'El. paštas', autoComplete: 'email', hint: 'Atsakymą galime atsiųsti ir el. paštu.' },
     message: {
       label: 'Papildoma informacija',
       placeholder: 'Pvz. ar vaikas jau žaidė futbolą, patogios dienos, sveikatos ypatumai',
@@ -43,7 +43,7 @@ export const trialPage = {
     birthYear: 'Pasirinkite vaiko gimimo metus.',
     parentName: 'Įrašykite savo vardą.',
     phone: 'Įrašykite telefono numerį, pvz. +370 600 00000.',
-    email: 'Patikrinkite el. pašto adresą.',
+    email: 'Įrašykite el. pašto adresą, pvz. vardas@pastas.lt.',
     consent: 'Reikia jūsų sutikimo, kad galėtume susisiekti.',
     send: 'Nepavyko išsiųsti registracijos. Bandykite dar kartą arba susisiekite telefonu ar el. paštu.',
   },

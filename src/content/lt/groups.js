@@ -7,7 +7,8 @@ export const groups = [
   { metai: '2015 / 2016', grupe: 'A', vyrTreneris: null, asistentai: [] },
   { metai: '2015 / 2016', grupe: 'B', vyrTreneris: null, asistentai: [] },
   { metai: '2017 / 2018', grupe: null, vyrTreneris: null, asistentai: [] },
-  { metai: '2019 / 2020 / 2021', grupe: null, vyrTreneris: null, asistentai: [] },
+  { metai: '2019 / 2020', grupe: null, vyrTreneris: null, asistentai: [] },
+  { metai: '2021 / 2022', grupe: null, vyrTreneris: null, asistentai: [] },
 ];
 
 export const methodology = [
