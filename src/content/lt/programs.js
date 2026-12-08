@@ -4,7 +4,7 @@ export const programsPage = {
   seo: {
     title: 'Ugdymo programa ir amžiaus grupės',
     description:
-      'FA Kaunas ugdymo metodika ir treniruojamos amžiaus grupės: 2015–2016, 2017–2018 ir 2019–2021 m. gimę vaikai. Sužinokite, kuri grupė tinka jūsų vaikui.',
+      'FA Kaunas ugdymo metodika ir treniruojamos amžiaus grupės: 2015–2016, 2017–2018, 2019–2020 ir 2021–2022 m. gimę vaikai. Sužinokite, kuri grupė tinka jūsų vaikui.',
   },
   hero: {
     eyebrow: 'Akademija',
